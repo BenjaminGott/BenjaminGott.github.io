@@ -472,6 +472,17 @@ h3 {
   box-shadow: var(--shadow);
 }
 
+/* Portrait screenshots (Archipop): the same frames, at the strip's height. */
+
+.gallery-track.portrait {
+  gap: 16px;
+}
+
+.gallery-track.portrait img {
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
 /* Trailer (game pages) */
 
 .trailer {
@@ -492,6 +503,11 @@ h3 {
   border-radius: 16px;
   background: var(--ink);
   box-shadow: var(--shadow);
+}
+
+.trailer video.portrait {
+  width: min(100%, 320px);
+  aspect-ratio: 9 / 16;
 }
 
 /* Long-form text (privacy policy) */
