@@ -15,6 +15,8 @@ French versions of the app pages.
 | Matcha Rush — privacy policy | `/matcha-rush/privacy/` |
 | Matcha Rush, in French | `/matcha-rush/fr/` |
 | Matcha Rush — privacy policy, in French | `/matcha-rush/fr/privacy/` |
+| Archipop — privacy policy | `/archipop/privacy/` |
+| Archipop — privacy policy, in French | `/archipop/fr/privacy/` |
 
 The app pages have an EN | FR switch in the header.
 Screenshots live in `assets/img/<app>-screens/` (English) and `…/fr/`
@@ -37,6 +39,11 @@ policy comes from `tool/store/confidentialite/` in its repository.
 Old paths redirect to the current ones: `/biblivre/…` (the app's first name)
 and `/mybookmark/confidentialite/` (the French privacy URL).
 `/matcha-rush/confidentialite/` forwards to the French privacy policy.
+`/archipop/confidentialite/` does the same for Archipop.
+
+Archipop has no page of its own yet, only its privacy policy. The game shows
+the same text in its settings (`confidentialite.html` in its repository):
+change both together.
 
 ## Adding an app
 
