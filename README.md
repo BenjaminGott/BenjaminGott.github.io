@@ -15,7 +15,9 @@ French versions of the app pages.
 | Matcha Rush — privacy policy | `/matcha-rush/privacy/` |
 | Matcha Rush, in French | `/matcha-rush/fr/` |
 | Matcha Rush — privacy policy, in French | `/matcha-rush/fr/privacy/` |
+| Archipop (in development) | `/archipop/` |
 | Archipop — privacy policy | `/archipop/privacy/` |
+| Archipop, in French | `/archipop/fr/` |
 | Archipop — privacy policy, in French | `/archipop/fr/privacy/` |
 
 The app pages have an EN | FR switch in the header.
@@ -41,9 +43,11 @@ and `/mybookmark/confidentialite/` (the French privacy URL).
 `/matcha-rush/confidentialite/` forwards to the French privacy policy.
 `/archipop/confidentialite/` does the same for Archipop.
 
-Archipop has no page of its own yet, only its privacy policy. The game shows
-the same text in its settings (`confidentialite.html` in its repository):
-change both together.
+Archipop isn't released yet either: same `.badge`, and the same Google Play
+link to add at release. Its screenshots (six in English, seven in French) and
+its 30-second video are the ones made for its Google Play listing, resized to
+720 × 1280. The game shows its privacy policy in its settings
+(`confidentialite.html` in its repository): change both together.
 
 ## Adding an app
 
