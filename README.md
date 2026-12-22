@@ -24,6 +24,12 @@ MyBookmark has a presentation video in `assets/video/mybookmark-en|fr.mp4`
 (and `.webm`), shown in the `.trailer` section with a poster image, made by
 `tool/screenshots/video.py` in its repository.
 
+Matcha Rush has the same six screenshots as its Google Play listing, in
+`assets/img/matcha-rush-screens/` (`fr/` in French), and a 21-second video,
+`assets/video/matcha-rush-en|fr.mp4`. They come from `tool/store/` in its
+repository (`visuels.js` and `videos.py`), resized to 1280 × 720 WebP and
+re-encoded for the web.
+
 Matcha Rush isn't released yet: a `.badge` says so on the home page and on
 its page. Remove it, and add the Google Play link, at release. Its privacy
 policy comes from `tool/store/confidentialite/` in its repository.
