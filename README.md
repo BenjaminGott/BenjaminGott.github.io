@@ -2,7 +2,7 @@
 
 Static site published with GitHub Pages: <https://benjamingott.github.io/>.
 Plain HTML and one stylesheet, no build step. The site is in English, with
-French versions of the MyBookmark pages.
+French versions of the app pages.
 
 | Page | Path |
 | --- | --- |
@@ -11,8 +11,12 @@ French versions of the MyBookmark pages.
 | MyBookmark — privacy policy | `/mybookmark/privacy/` |
 | MyBookmark, in French | `/mybookmark/fr/` |
 | MyBookmark — privacy policy, in French | `/mybookmark/fr/privacy/` |
+| Matcha Rush (in development) | `/matcha-rush/` |
+| Matcha Rush — privacy policy | `/matcha-rush/privacy/` |
+| Matcha Rush, in French | `/matcha-rush/fr/` |
+| Matcha Rush — privacy policy, in French | `/matcha-rush/fr/privacy/` |
 
-The MyBookmark pages have an EN | FR switch in the header.
+The app pages have an EN | FR switch in the header.
 Screenshots live in `assets/img/<app>-screens/` (English) and `…/fr/`
 (French). MyBookmark's come from `tool/screenshots` in its repository.
 
@@ -20,8 +24,13 @@ MyBookmark has a presentation video in `assets/video/mybookmark-en|fr.mp4`
 (and `.webm`), shown in the `.trailer` section with a poster image, made by
 `tool/screenshots/video.py` in its repository.
 
+Matcha Rush isn't released yet: a `.badge` says so on the home page and on
+its page. Remove it, and add the Google Play link, at release. Its privacy
+policy comes from `tool/store/confidentialite/` in its repository.
+
 Old paths redirect to the current ones: `/biblivre/…` (the app's first name)
 and `/mybookmark/confidentialite/` (the French privacy URL).
+`/matcha-rush/confidentialite/` forwards to the French privacy policy.
 
 ## Adding an app
 
